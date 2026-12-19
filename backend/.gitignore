@@ -1,0 +1,114 @@
+
+# ==========================================
+# NODE.JS
+# ==========================================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# ==========================================
+# ENVIRONMENT VARIABLES & SECRETS
+# ==========================================
+.env
+.env.*
+!.env.example
+
+# ==========================================
+# BUILD & DISTRIBUTION
+# ==========================================
+dist/
+build/
+out/
+coverage/
+.next/
+.vite/
+.turbo/
+
+# ==========================================
+# LOGS
+# ==========================================
+logs/
+*.log
+
+# ==========================================
+# CACHE & TEMPORARY FILES
+# ==========================================
+.cache/
+.temp/
+tmp/
+temp/
+.eslintcache
+.stylelintcache
+.parcel-cache/
+
+# ==========================================
+# MACOS SYSTEM FILES
+# ==========================================
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100/
+.Trashes/
+.fseventsd/
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+
+# macOS resource fork files
+Icon?
+._*
+.AppleDB
+.AppleDesktop
+Network Trash Folder/
+Temporary Items/
+.apdisk
+
+# ==========================================
+# WINDOWS SYSTEM FILES
+# ==========================================
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# ==========================================
+# IDE & EDITORS
+# ==========================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*.swn
+*~
+
+# ==========================================
+# POSTGRESQL
+# ==========================================
+*.dump
+*.backup
+*.sql.gz
+postgres-data/
+pgdata/
+
+# ==========================================
+# TESTING
+# ==========================================
+.nyc_output/
+playwright-report/
+test-results/
+
+# ==========================================
+# TYPESCRIPT (IF USED)
+# ==========================================
+*.tsbuildinfo
+
+# ==========================================
+# MISCELLANEOUS
+# ==========================================
+*.orig
+*.rej
+*.bak
